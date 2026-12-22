@@ -2,6 +2,7 @@ services:
   - type: static
     name: supertech-rail-infra
     autoDeploy: true
+    publicPath: ./
     # Render will serve files from root directory
     # Last updated: 2026-12-23T04:24:00Z
     headers:
