@@ -2,8 +2,7 @@ services:
   - type: static
     name: supertech-rail-infra
     autoDeploy: true
-    buildCommand: bash build.sh
-    publishPath: build
+    publicPath: .
     headers:
       - path: /assets/*
         name: Cache-Control
