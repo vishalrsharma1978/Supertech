@@ -2,7 +2,7 @@ services:
   - type: static
     name: supertech-rail-infra
     autoDeploy: true
-    buildCommand: "mkdir -p build && cp -r !(build|node_modules|.git) build/ 2>/dev/null; cp *.html build/ 2>/dev/null; cp -r assets build/ 2>/dev/null; cp -r css build/ 2>/dev/null; cp -r images build/ 2>/dev/null; cp -r js build/ 2>/dev/null; true"
+    buildCommand: bash build.sh
     publishPath: build
     headers:
       - path: /assets/*
