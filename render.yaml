@@ -4,6 +4,8 @@ services:
     runtime: static
     staticPublishPath: .
     autoDeploy: true
+    # Last updated: 2026-12-23T03:47:55Z
+    # Force Render webhook: manual redeploy needed
     headers:
       - path: /assets/*
         name: Cache-Control
