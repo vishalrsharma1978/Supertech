@@ -1,10 +1,9 @@
 services:
   - type: static
     name: supertech-rail-infra
-    staticPublishPath: .
     autoDeploy: true
-    # Last updated: 2026-12-23T04:23:28Z
-    # Fixed: Use static type (not web) for proper static site deployment
+    # Render will serve files from root directory
+    # Last updated: 2026-12-23T04:24:00Z
     headers:
       - path: /assets/*
         name: Cache-Control
