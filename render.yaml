@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: paramount-rail-infra
+    name: supertech-rail-infra
     runtime: static
     staticPublishPath: .
     autoDeploy: true
