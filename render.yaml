@@ -4,9 +4,13 @@ services:
     runtime: static
     staticPublishPath: .
     autoDeploy: true
-    # Last updated: 2026-12-23T03:47:55Z
-    # Force Render webhook: manual redeploy needed
+    buildCommand: "echo 'Static site - no build needed'"
+    # Last updated: 2026-12-23T04:14:01Z
+    # Fixed: Added explicit build command for static site
     headers:
       - path: /assets/*
         name: Cache-Control
         value: public, max-age=86400
+      - path: /*.html
+        name: Cache-Control
+        value: public, max-age=3600
