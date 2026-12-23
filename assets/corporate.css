@@ -795,11 +795,57 @@ figcaption,
   margin: 8px 0 0;
 }
 
+.coverage-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border: 1px solid var(--corporate-blue);
+  border-radius: 4px;
+  background: var(--corporate-blue);
+  color: #fff;
+  font: 700 0.9rem Manrope, sans-serif;
+  list-style: none;
+  cursor: pointer;
+}
+
+.coverage-toggle::-webkit-details-marker {
+  display: none;
+}
+
+.coverage-toggle::after {
+  content: "+";
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.coverage-toggle:hover {
+  background: var(--corporate-navy);
+}
+
+.coverage-toggle:focus-visible {
+  outline: 3px solid var(--corporate-accent);
+  outline-offset: 3px;
+}
+
+.coverage-hide,
+.coverage-details[open] .coverage-show {
+  display: none;
+}
+
+.coverage-details[open] .coverage-hide {
+  display: inline;
+}
+
+.coverage-details[open] .coverage-toggle::after {
+  content: "\2212";
+}
+
 .coverage-zones {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
   gap: 12px;
-  margin: 0;
+  margin: 20px 0 0;
   padding: 0;
   list-style: none;
 }
