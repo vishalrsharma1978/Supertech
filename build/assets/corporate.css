@@ -507,6 +507,48 @@ figcaption,
 
 .company-image {
   border-color: var(--corporate-border);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: minmax(0, 1fr) clamp(90px, 11vw, 150px);
+  gap: 4px;
+  min-height: 520px;
+  background: #fff;
+}
+
+.company-image a {
+  display: block;
+  min-height: 0;
+  overflow: hidden;
+  cursor: zoom-in;
+}
+
+.company-image a:focus-visible {
+  outline: 3px solid var(--corporate-blue);
+  outline-offset: -3px;
+}
+
+.company-image .company-image-main {
+  grid-column: 1 / -1;
+}
+
+.company-image img {
+  filter: none;
+}
+
+.company-image::after {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .company-image {
+    min-height: 430px;
+  }
+}
+
+@media (max-width: 600px) {
+  .company-image {
+    min-height: 280px;
+  }
 }
 
 .company-image::after,

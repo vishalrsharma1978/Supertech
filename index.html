@@ -74,7 +74,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/assets/styles.css?v=20" />
-    <link rel="stylesheet" href="/assets/corporate.css?v=22" />
+    <link rel="stylesheet" href="/assets/corporate.css?v=23" />
 
     <script type="application/ld+json">
       {
@@ -566,10 +566,18 @@
         </div>
         <div class="company-story">
           <div class="company-image">
-            <img
-              src="/assets/vision-plant.png"
-              alt="Railway sleeper manufacturing and storage facility"
-            />
+            <a class="company-image-main" href="/imgs/Welcome1.jpeg" aria-label="Enlarge Supertech plant entrance image">
+              <img src="/imgs/Welcome1.jpeg" alt="Entrance to the Supertech plant" />
+            </a>
+            <a href="/imgs/Welcome2.jpeg" aria-label="Enlarge Supertech plant yard image">
+              <img src="/imgs/Welcome2.jpeg" alt="Supertech plant yard and production tracks" loading="lazy" />
+            </a>
+            <a href="/imgs/Welcome3.jpeg" aria-label="Enlarge Supertech manufacturing facility image">
+              <img src="/imgs/Welcome3.jpeg" alt="Supertech manufacturing facility exterior" loading="lazy" />
+            </a>
+            <a href="/imgs/Welcome4.jpeg" aria-label="Enlarge concrete sleepers image">
+              <img src="/imgs/Welcome4.jpeg" alt="Concrete sleepers stacked at the plant" loading="lazy" />
+            </a>
           </div>
           <div class="purpose-grid">
             <article>
@@ -1501,7 +1509,7 @@
             <p>
               <a href="supertech.html#products">Full Supertech catalogue</a>
             </p>
-            <strong>12 sleeper types</strong>
+            <strong>22 sleeper types</strong>
           </div>
           <div class="spec-row">
             <span>05</span>
@@ -1598,60 +1606,60 @@
         <div class="gallery-grid">
           <figure>
             <a
-              href="/assets/enhanced/gallery1.jpg"
-              aria-label="Enlarge stacked concrete sleepers image"
+              href="/assets/production-gallery/prd1.jpeg"
+              aria-label="Enlarge sleeper production yard image"
             >
               <img
-                src="/assets/enhanced/gallery1.jpg"
-                alt="Stacks of concrete sleepers in a yard"
+                src="/assets/production-gallery/prd1.jpeg"
+                alt="Concrete sleepers stacked in the production yard"
                 loading="lazy"
               />
             </a>
           </figure>
           <figure>
             <a
-              href="/assets/enhanced/gallery2.jpg"
-              aria-label="Enlarge concrete sleeper yard image"
+              href="/assets/production-gallery/Prd2.jpeg"
+              aria-label="Enlarge sleeper plant image"
             >
               <img
-                src="/assets/enhanced/gallery2.jpg"
-                alt="Concrete sleepers and equipment in a yard"
+                src="/assets/production-gallery/Prd2.jpeg"
+                alt="Sleeper manufacturing plant and production yard"
                 loading="lazy"
               />
             </a>
           </figure>
           <figure>
             <a
-              href="/assets/enhanced/gallery3.jpg"
-              aria-label="Enlarge sleeper yard image"
+              href="/assets/production-gallery/Prd3.jpeg"
+              aria-label="Enlarge production tracks image"
             >
               <img
-                src="/assets/enhanced/gallery3.jpg"
-                alt="Concrete sleeper stacks and equipment in a yard"
+                src="/assets/production-gallery/Prd3.jpeg"
+                alt="Production tracks and equipment at the plant"
                 loading="lazy"
               />
             </a>
           </figure>
           <figure>
             <a
-              href="/assets/enhanced/gallery4.jpg"
-              aria-label="Enlarge sleeper stacks image"
+              href="/assets/production-gallery/Prd4.jpeg"
+              aria-label="Enlarge sleeper handling image"
             >
               <img
-                src="/assets/enhanced/gallery4.jpg"
-                alt="Stacks of concrete sleepers in a yard"
+                src="/assets/production-gallery/Prd4.jpeg"
+                alt="Concrete sleepers on a trolley in the production area"
                 loading="lazy"
               />
             </a>
           </figure>
           <figure>
             <a
-              href="/assets/enhanced/banner3.jpg"
-              aria-label="Enlarge curved railway track image"
+              href="/assets/production-gallery/Prd5.jpeg"
+              aria-label="Enlarge finished concrete sleepers image"
             >
               <img
-                src="/assets/enhanced/banner3.jpg"
-                alt="Curved railway track with concrete sleepers"
+                src="/assets/production-gallery/Prd5.jpeg"
+                alt="Four finished concrete sleepers at the plant"
                 loading="lazy"
               />
             </a>
@@ -2305,7 +2313,7 @@
             "#gallery-preview-caption",
           );
           document
-            .querySelectorAll(".gallery-grid a, .catalog-grid a")
+            .querySelectorAll(".gallery-grid a, .catalog-grid a, .company-image a")
             .forEach(function (link) {
               link.addEventListener("click", function (event) {
                 if (

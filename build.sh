@@ -6,6 +6,7 @@ mkdir -p build
 # Copy all HTML, CSS, JS, and media files to build directory
 cp -v *.html build/ 2>/dev/null || true
 cp -rv assets build/ 2>/dev/null || true
+cp -rv imgs build/ || exit 1
 cp -rv css build/ 2>/dev/null || true
 cp -rv images build/ 2>/dev/null || true
 cp -rv js build/ 2>/dev/null || true
